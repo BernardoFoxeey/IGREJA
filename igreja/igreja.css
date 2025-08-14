@@ -1,0 +1,118 @@
+/* Estilos Gerais */
+:root {
+  --bege-claro: #f5f5dc;  /* Bege claro */
+  --marrom: #8B4513;      /* Marrom tradicional */
+  --marrom-escuro: #5D2906; /* Marrom mais escuro */
+  --marrom-claro: #A0522D;  /* Marrom mais claro */
+  --branco: #ffffff;
+  --preto: #333333;
+  --sombra: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background-color: var(--bege-claro);
+  color: var(--preto);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Topo Fixo */
+.topo-fixo {
+  background-color: var(--marrom);
+  color: var(--branco);
+  padding: 1.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  border-radius: 0 0 8px 8px;
+  box-shadow: var(--sombra);
+}
+
+.topo-fixo h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.3;
+}
+
+/* Botões de Navegação */
+button {
+  background-color: var(--marrom-claro);
+  color: var(--branco);
+  border: none;
+  padding: 12px 20px;
+  margin: 5px;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--sombra);
+}
+
+button:hover {
+  background-color: var(--marrom-escuro);
+  transform: translateY(-2px);
+}
+
+/* Seção Principal */
+.secao {
+  background-color: var(--branco);
+  padding: 2rem;
+  margin: 2rem 0;
+  border-radius: 8px;
+  box-shadow: var(--sombra);
+  border-left: 4px solid var(--marrom);
+}
+
+.secao h2 {
+  color: var(--marrom);
+  margin-top: 0;
+  font-size: 1.8rem;
+  border-bottom: 1px solid var(--bege-claro);
+  padding-bottom: 10px;
+}
+
+/* Imagem da Capela */
+.foto-igreja {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border: 3px solid var(--marrom-claro);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .topo-fixo h1 {
+    font-size: 1.5rem;
+  }
+  
+  button {
+    display: block;
+    width: 100%;
+    margin: 5px 0;
+  }
+  
+  .secao {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .topo-fixo h1 {
+    font-size: 1.3rem;
+  }
+  
+  .secao {
+    padding: 1rem;
+  }
+}
